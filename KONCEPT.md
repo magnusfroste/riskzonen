@@ -1,35 +1,19 @@
-# Rimlighetskollen – koncept
+# Riskzonen – koncept
 
-**Mål (en sak per app):** träna rimlighetsbedömning – att uppskatta innan man räknar och att upptäcka ett svar som är orimligt stort eller litet.
+**Mål (en sak):** eleven ska kunna koppla en naturhändelse till den plats där den återkommer, förklara varför den återkommer och föreslå vad som minskar risken.
 
-**Målgrupp:** åk 4–6 (9–12 år). Frågan läses av eleven och läses också upp.
+**Målgrupp:** geografi åk 7–9.
 
-**Kärnmekanik (touch först):** ett scenario ritas (varukorg med prislappar, en räkning på ett kort, en sak) + en fråga + tre stora svarskort. Ett tryck = svar. Fel svar kostar inget: ledtråd, sedan pulserande rätt kort. Stjärna bara vid rätt på första försöket.
+**Kärnmekanik (touch först):** en ritad plats (jordbävning, vulkan, floddelta, cyklon, torka) plus en fråga och tre kort. Ett tryck = ett svar. Rätt svar ger en förklaring som knyter händelsen till platsens geografi.
 
-**Nivåer (5 uppgifter vardera):**
-1. Räkna ungefär: 19+24+38 kr, 3×95 kr, 4×18 kr, 2 l/dag i 7 dagar, 248 km dit och tillbaka.
-2. Rimligt eller inte: 48×3=1 440, 199+203=402, 6×70=42, 1 000−350=650, 25×4=1 000.
-3. Välj rimlig storlek: skolväska (6 kg), glas (2 dl), klassrum (9 m), fotbollsmatch (60 min), vuxen (75 kg).
+**Session:** 3 nivåer × 5 uppgifter ≈ 5 minuter. Nivå 1: vad brukar hända här. Nivå 2: varför återkommer det. Nivå 3: vad minskar risken.
 
-**5-minuterssession:** 15 uppgifter, ca 20 s per uppgift inklusive förklaring.
+**Belöning:** stjärna för rätt på första försöket, 15 möjliga; slutraden säger vad eleven nu kan berätta för en vuxen.
 
-**Belöning barnet kan berätta om:** "Jag hittade svaret som var tio gånger för stort."
+**Vad eleven lär:** plattgränser och sprickor (Japan, Island), lågt delta och monsunregn (Bangladesh), varmt hav och cyklonbanor (Filippinerna), torrt klimat (Sahel) – samt åtgärder som jordbävningssäkra hus, vulkanövervakning, vallar och skyddsrum, evakuering och vattenhushållning.
 
-**Vad barnet lär:** överslagsräkning, positionssystemets nollor, rimliga enheter och storlekar i vardagen.
+**Lgr22:** GE.7-9.1.2 "Rumslig utbredning av sårbara platser på jorden, till exempel områden som riskerar att återkommande drabbas av naturhändelser."
 
-**Lgr22:** MA.4-6.1.8 "Rimlighetsbedömning vid uppskattningar och beräkningar."
+**Varför iPad:** allt ryms på en skärm i både liggande och stående, korten är ≥72 px höga, ingen scroll, röst via mp3.
 
-**Varför iPad:** allt ryms på en skärm, tre kort med minst 72 px höjd, inget drag, inget tangentbord, ljudet är förinspelat (omni) och går att stänga av.
-
-## Testplan (mätbar)
-- 1024×768, 768×1024, 390×844, 1440×900: `scrollHeight-innerHeight == 0`, `scrollWidth-innerWidth == 0`.
-- Hela sessionen spelas med `Input.dispatchTouchEvent`: 15 uppgifter, stjärnor räknas, förklaring visas, nivåövergång och slutskärm fungerar.
-- Rätt svar kontrolleras mot data: varje uppgift har exakt ett rätt index, och förklaringens tal stämmer med uppgiften (testas i verify.cjs).
-- Ingen talsyntes i koden (`speechSynthesis` = 0), varje replik har en mp3.
-- Kortbild 1200×900 tagen i spelmoment.
-
-## Validering (go/no-go)
-Delegation till en andra agent fanns inte i denna körnings verktygslåda; granskningen gjordes i stället mot de tre kraven med datafilen som underlag och skrevs hit:
-(a) frivilligt 5 minuter – 15 korta uppgifter med direkt återkoppling, stjärnor och en tydlig slutskärm; mekaniken är ett tryck per uppgift.
-(b) verkligt kunskapskrav – MA.4-6.1.8, ordagrant ur get_curriculum ("Rimlighetsbedömning vid uppskattningar och beräkningar.").
-(c) teknisk risk – låg: statisk app, samma skelett som talsystemet, inget canvas, inget nätberoende utom röstfilerna. **GO.**
+**Testplan:** 0 px scroll i 1024×768, 768×1024, 390×844, 1440×900; hel session med touch-event; 15/15 stjärnor; mp3 faktiskt efterfrågade; verify.cjs 112 kontroller; check_app utan anmärkning.
