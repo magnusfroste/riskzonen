@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Riskzonen – varför drabbas vissa platser?</title>
+<meta name="description" content="Utforska platser som återkommande drabbas av jordbävning, vulkan, översvämning, cyklon och torka. Geografi åk 7–9, Lgr22: sårbara platsers rumsliga utbredning.">
+<meta name="theme-color" content="#a0522d">
+<meta name="skolappar:version" content="1">
+<meta name="skolappar:updated" content="2026-12-09">
+<link rel="canonical" href="https://riskzonen.shipholm.dev/">
+<meta property="og:title" content="Riskzonen – varför drabbas vissa platser?">
+<meta property="og:description" content="Femton uppgifter om naturhändelser, varför de återkommer på samma plats och hur risken kan minska. Geografi åk 7–9.">
+<meta property="og:image" content="https://riskzonen.shipholm.dev/og.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" sizes="48x48">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="skolappar:kotten" content="top-left">
+<style>
+:root{--papper:#f7f2e6;--text:#22303a;--mork:#1b2833;--kort:#fffdf6;--ljus:#d9c9ad;--accent:#a0522d;--fel:#b5493f;}
+</style>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="hud">
+  <div class="hud-rad">
+    <span class="hud-niva" id="hudniva">Nivå 1</span>
+    <span class="hud-upg" id="hudupg">1/5</span>
+    <button class="hud-knapp" id="ljudknapp" aria-label="Stäng av ljud">🔊</button>
+    <span class="hud-stjarnor" id="hudstjarnor">0 ★</span>
+  </div>
+</div>
+
+<main id="spela" hidden>
+  <p class="fragrad" id="fragrad"></p>
+  <div class="scen" id="scen"></div>
+  <div class="svar" id="svar"></div>
+  <p class="forklaring" id="forklaring" hidden></p>
+  <div class="nastarad" id="nastarad" hidden><button class="knapp" id="nasta">Nästa</button></div>
+</main>
+
+<section class="skarm" id="startskarm">
+  <div class="start-lada">
+    <svg class="kotten" viewBox="0 0 100 110" aria-hidden="true">
+      <path d="M50 6 C30 16 20 40 22 62 C24 88 36 102 50 104 C64 102 76 88 78 62 C80 40 70 16 50 6 Z" fill="#8a5a2b"/>
+      <path d="M50 14 C36 22 30 40 31 58 C32 78 40 92 50 95 C60 92 68 78 69 58 C70 40 64 22 50 14 Z" fill="#a5703a"/>
+      <circle cx="41" cy="56" r="9" fill="#fffdf6"/><circle cx="59" cy="56" r="9" fill="#fffdf6"/>
+      <circle cx="42" cy="57" r="4.5" fill="#22303a"/><circle cx="60" cy="57" r="4.5" fill="#22303a"/>
+      <path d="M44 74 q6 6 12 0" fill="none" stroke="#22303a" stroke-width="3" stroke-linecap="round"/>
+      <path d="M50 6 l-4 -5 M50 6 l5 -5" stroke="#a0522d" stroke-width="3" stroke-linecap="round"/>
+    </svg>
+    <h1>Riskzonen</h1>
+    <p class="underrubrik">Varför skakar marken i Japan, och varför svämmar floderna över i Bangladesh nästan varje år? Utforska fem platser som naturen återkommer till.</p>
+    <button class="play">Spela</button>
+    <details class="vuxen">
+      <summary>För dig som är vuxen</summary>
+      <p><strong>Vad appen tränar:</strong> att koppla en naturhändelse till den plats där den återkommer, förklara varför den återkommer och föreslå vad som minskar risken. Nivå 1: vad brukar hända här (Japan, Island, Bangladesh, Filippinerna, Sahel). Nivå 2: orsaken (plattgräns, spricka med magma, lågt delta med monsunregn, varmt hav, torrt klimat). Nivå 3: åtgärder (jordbävningssäkra hus och tidig varning, vulkanövervakning, vallar och skyddsrum, evakuering före landfall, regnvatten och torktåliga grödor). Varje svar följs av en förklaring.</p>
+      <p class="lgr22">Lgr22, Geografi åk 7–9: ”Rumslig utbredning av sårbara platser på jorden, till exempel områden som riskerar att återkommande drabbas av naturhändelser.” (GE.7-9.1.2)</p>
+      <p><strong>Källor:</strong> Skolverkets kursplan i geografi (Lgr22); USGS om plattgränser och jordbävningar; SMHI och IPCC om tropiska cykloner och torka.</p>
+      <p><strong>Så spelar du:</strong> tryck på Spela och välj det kort som passar. Fel svar kostar inget – du får en ledtråd och provar igen. Fem uppgifter per nivå, tre nivåer, femton stjärnor.</p>
+      <p class="version">Version 1 · uppdaterad 2026-12-09 · Riskzonen · <a href="https://www.skolappar.org/app/riskzonen">Riskzonen på skolappar.org</a> · gratis, utan konto och utan reklam</p>
+    </details>
+  </div>
+</section>
+
+<section class="skarm" id="nivaklar" hidden>
+  <div class="start-lada">
+    <h2 id="niva-titel">Nivån är klar!</h2>
+    <p class="slutstjarnor" id="niva-stjarnor"></p>
+    <button class="play" id="niva-vidare">Nästa nivå</button>
+  </div>
+</section>
+
+<section class="skarm" id="slutskarm" hidden>
+  <div class="start-lada">
+    <h2>Alla nivåer är klara!</h2>
+    <p class="slutstjarnor" id="slut-stjarnor"></p>
+    <p>Nu kan du förklara varför vissa platser drabbas om och om igen – och vad människor kan göra för att minska risken.</p>
+    <button class="play" id="spela-igen">Spela igen</button>
+  </div>
+</section>
+
+<script src="ljud/lines.js"></script>
+<script src="ljud/rosten.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="https://www.skolappar.org/kotten.js" defer></script>
+</body>
+</html>
