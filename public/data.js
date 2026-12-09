@@ -17,22 +17,22 @@ window.TS = {
     /* ---------- nivå 1: vad brukar hända här ---------- */
     {
       niva: 1, r: 0,
-      fraga: "Japan ligger där två plattor i jordskorpan möts. Vad brukar hända där?",
-      alt: ["Jordbävning", "Torka", "Översvämning av smältvatten"],
-      forklaring: "Japan ligger på Stillahavsplattans kant, där den möter den eurasiska plattan. Plattorna pressas mot varandra och rör sig ryckvis – därför skakar marken ofta.",
+      fraga: "Japan ligger där flera plattor i jordskorpan möts. Vad brukar hända där?",
+      alt: ["Jordbävning", "Torka i öknen", "Inlandsisen smälter"],
+      forklaring: "Vid Japan möts fyra plattor. Plattorna under havet i öster och söder pressas in under plattorna som Japan ligger på. De rör sig ryckvis – därför skakar marken ofta.",
       scen: { typ: "plats", namn: "jordskalv" }
     },
     {
       niva: 1, r: 1,
       fraga: "Island ligger mitt på en spricka mellan två plattor. Vad brukar hända där?",
-      alt: ["Jordskalv i öknen", "Vulkanutbrott", "Orkaner"],
-      forklaring: "På Island glider Nordamerikanska och Eurasiska plattan ifrån varandra. Magma stiger upp genom sprickan och når ytan som lava – ön är byggd av vulkanutbrott.",
+      alt: ["Monsunregn", "Vulkanutbrott", "Tropiska cykloner"],
+      forklaring: "På Island glider nordamerikanska och eurasiska plattan ifrån varandra. Magma stiger upp genom sprickan och når ytan som lava – ön är byggd av vulkanutbrott.",
       scen: { typ: "plats", namn: "vulkan" }
     },
     {
       niva: 1, r: 2,
       fraga: "Bangladesh ligger i Gangesdeltat, bara några meter över havet. Vad brukar hända där?",
-      alt: ["Vulkanutbrott", "Jordbävning", "Översvämning"],
+      alt: ["Vulkanutbrott", "Snöstormar", "Översvämning"],
       forklaring: "Landet är lågt och platt, och flera stora floder möts där. När monsunregnen kommer svämmar floderna över stora områden nästan varje år.",
       scen: { typ: "plats", namn: "flod" }
     },
@@ -55,18 +55,18 @@ window.TS = {
     {
       niva: 2, r: 0,
       fraga: "Varför återkommer jordbävningarna i Japan?",
-      alt: ["Två plattor möts och den ena pressas under den andra",
-        "Det regnar mycket på sommaren",
-        "Havet runt Japan är kallt"],
-      forklaring: "Japan ligger vid en gräns där Stillahavsplattan pressas under den eurasiska plattan. Rörelsen bygger upp spänningar som släpper i jordbävningar, om och om igen.",
+      alt: ["Plattor möts och havsplattor pressas in under landet",
+        "Solen värmer marken för mycket",
+        "Det finns stora öknar i landet"],
+      forklaring: "Vid Japan pressas Stillahavsplattan och Filippinska plattan in under plattorna som landet ligger på. Rörelsen bygger upp spänningar som släpper i jordbävningar, om och om igen.",
       scen: { typ: "plats", namn: "jordskalv" }
     },
     {
       niva: 2, r: 1,
       fraga: "Varför återkommer vulkanutbrotten på Island?",
-      alt: ["Ön ligger i en torr öken",
+      alt: ["Ön ligger i ett varmt hav",
         "Plattorna glider ifrån varandra och magma stiger upp",
-        "Det blåser starka vindar över ön"],
+        "Monsunregn faller varje sommar"],
       forklaring: "Island ligger på den mittatlantiska ryggen, där två plattor rör sig ifrån varandra. Sprickorna öppnar vägen för magma, och därför finns där både sprickor och vulkaner.",
       scen: { typ: "plats", namn: "vulkan" }
     },
@@ -74,7 +74,7 @@ window.TS = {
       niva: 2, r: 2,
       fraga: "Varför översvämmas Bangladesh nästan varje år?",
       alt: ["Det finns många vulkaner i landet",
-        "Landet ligger på en plattgräns",
+        "Landet ligger högt uppe i bergen",
         "Lågt delta och kraftiga monsunregn"],
       forklaring: "Stora delar av Bangladesh ligger bara några meter över havet, och floderna från Himalaya fylls av monsunregnet. Vattnet har ingenstans att ta vägen.",
       scen: { typ: "plats", namn: "flod" }
@@ -83,7 +83,7 @@ window.TS = {
       niva: 2, r: 0,
       fraga: "Varför drar tyfoner in över Filippinerna?",
       alt: ["Havet är varmt och cyklonerna bildas över det",
-        "Landet ligger nära en plattgräns",
+        "Havet runt landet är kallt",
         "Bergen i landet skapar torka"],
       forklaring: "Tropiska cykloner bildas över hav som är minst 26–27 grader varmt. Filippinerna ligger mitt i det varma Stilla havet och ligger dessutom i den väg cyklonerna oftast tar.",
       scen: { typ: "plats", namn: "cyklon" }
@@ -91,9 +91,9 @@ window.TS = {
     {
       niva: 2, r: 1,
       fraga: "Varför blir det torka i Sahel?",
-      alt: ["Jordskorpan rör sig under marken",
+      alt: ["Vulkaner torkar ut marken",
         "Regnet kommer sällan och marken torkar ut",
-        "Floder från bergen svämmar över"],
+        "Snön smälter för tidigt på våren"],
       forklaring: "Sahel ligger i övergången mot Sahara. Regnet faller bara under några månader och uteblir helt vissa år, så marken och skörden torkar.",
       scen: { typ: "plats", namn: "torka" }
     },
@@ -137,7 +137,7 @@ window.TS = {
     },
     {
       niva: 3, r: 0,
-      fraga: "Vad minskar risken för torka i Sahel?",
+      fraga: "Vad minskar risken för människorna i Sahel när torkan kommer?",
       alt: ["Samla regnvatten och odla torktåliga grödor",
         "Odla grödor som kräver mycket vatten",
         "Hugga ner träden så att marken blir varm"],
